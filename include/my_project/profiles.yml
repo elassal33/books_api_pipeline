@@ -1,0 +1,14 @@
+my_project:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: RYHUYPA-LB72884
+      user: dbt
+      password: dbtPassword123
+      role: TRANSFORM
+      warehouse: COMPUTE_WH
+      database: BOOK_DB
+      schema: CONSUMPTION
+      threads: 4
+      client_session_keep_alive: False

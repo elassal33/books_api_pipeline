@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: landing
+    database: BOOK_DB
+    schema: RAW
+    tables:
+      - name: books
+        identifier: BOOKS_RAW
+        description: "Raw book data from source systems."
+ 

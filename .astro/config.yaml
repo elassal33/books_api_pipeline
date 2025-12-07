@@ -1,0 +1,7 @@
+project:
+    name: airflow-astro-project
+
+mounts:
+  - source: .dbt
+    target: /usr/local/airflow/.dbt
+    type: bind
